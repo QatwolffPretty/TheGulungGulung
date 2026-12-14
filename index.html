@@ -1,1 +1,97 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Gulung Gulung — Fresh Vietnamese Rolls</title><link rel="stylesheet" href="style.css"><script defer src="config.js"></script><script defer src="app.js"></script></head><body><div class="ticker" id="announcement">MUSLIM MADE / DAILY PRE-ORDERS</div><header><a href="index.html"><img class="logo" src="assets/logo.png" alt="The Gulung Gulung"></a><nav><a href="#menu">Menu</a><a href="#tracking">Track</a><a href="admin.html">Admin</a><a class="pill" href="#checkout">Bag <span id="count">0</span></a></nav></header><main><div id="notice" role="status" class="notice" hidden></div><section class="hero"><div><span class="eyebrow">FRESH VIETNAMESE ROLLS / <span id="location">AMPANG, KL</span></span><h1 id="headline">Good things<br>roll.</h1><p id="description">Fresh rolls, your favourite fillings, and two signature sauces.</p><div class="actions"><a class="btn" href="#menu">Explore menu ↗</a><a id="wa" class="btn outline" hidden>Order via WhatsApp</a></div><p id="shopstate" class="small">Connecting to store…</p></div><img class="heroimg" src="assets/udang.webp" alt="Fresh Vietnamese prawn rolls"></section><section id="menu"><span class="eyebrow">01 / THE MENU</span><h2>Pick your roll.</h2><div id="catalog">Loading menu…</div></section><section id="checkout"><span class="eyebrow">02 / PRE-ORDER</span><h2>Your bag.</h2><div class="split"><div class="panel"><div id="cart">Your bag is empty.</div><p class="total" id="total">RM0.00</p><button id="wacart" class="outline" hidden>Send bag to WhatsApp</button></div><form id="orderform" class="panel"><label>Full name<input name="customer" required maxlength="100"></label><label>WhatsApp / phone<input name="phone" type="tel" required maxlength="25"></label><label>Requested date (MYT)<input name="date" type="date" required></label><label>Fulfilment<select name="method"><option>Pickup</option><option>Grab / Lalamove</option></select></label><label>Notes / allergies<textarea name="notes" maxlength="1000"></textarea></label><label class="check"><input type="checkbox" required> I agree to the ordering terms below.</label><button id="place" disabled>Submit pre-order</button><p class="small">Price confirmed by the server. No payment until your order has been created. Rider fees are separate.</p></form></div><div id="payment" class="panel" hidden></div></section><section id="tracking"><span class="eyebrow">03 / FOLLOW YOUR ROLLS</span><h2>Track your order.</h2><form id="trackform" class="panel"><label>Order ID<input name="id" required></label><label>Private tracking code<input name="token" required></label><button>Check status</button></form><div id="trackingresult" aria-live="polite"></div></section><section><h2>Good to know.</h2><p id="terms"></p><p class="small">Privacy: your contact information is used to fulfil your order. Only authorized shop admins can access order details. Keep your tracking code private.</p></section></main><footer>THE GULUNG GULUNG · <a href="https://www.instagram.com/thegulunggulung/">Instagram</a> · <a href="admin.html">Owner login</a></footer><noscript>JavaScript is needed to place orders and track status. Please open in a normal browser.</noscript></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>The Gulung Gulung — Fresh Vietnamese Rolls</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="config.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div class="ticker" id="announcement">MUSLIM MADE / DAILY PRE-ORDERS</div>
+    <header>
+      <a href="index.html">
+        <img class="logo" src="assets/logo.png" alt="The Gulung Gulung"></a>
+      <nav>
+        <a href="#menu">Menu</a>
+        <a href="#tracking">Track</a>
+        <a href="admin.html">Admin</a>
+        <a class="pill" href="#checkout">Bag <span id="count">0</span></a>
+      </nav>
+    </header>
+    <main>
+      <div id="notice" role="status" class="notice" hidden></div>
+      <section class="hero">
+        <div>
+          <span class="eyebrow">FRESH VIETNAMESE ROLLS / <span id="location">AMPANG, KL</span></span>
+          <h1 id="headline">
+            Good things<br>roll.
+          </h1>
+          <p id="description">
+            Fresh rolls, your favourite fillings, and two signature sauces.
+          </p>
+          <div class="actions">
+            <a class="btn" href="#menu">Explore menu ↗</a>
+            <a id="wa" class="btn outline" hidden>Order via WhatsApp</a>
+          </div>
+          <p id="shopstate" class="small">
+            Connecting to store…
+          </p>
+        </div>
+        <img class="heroimg" src="assets/udang.webp" alt="Fresh Vietnamese prawn rolls">
+      </section>
+      <section id="menu">
+        <span class="eyebrow">01 / THE MENU</span>
+        <h2>Pick your roll.</h2>
+        <div id="catalog">Loading menu…</div>
+      </section>
+      <section id="checkout">
+        <span class="eyebrow">02 / PRE-ORDER</span>
+        <h2>Your bag.</h2>
+        <div class="split">
+          <div class="panel">
+            <div id="cart">Your bag is empty.</div>
+            <p class="total" id="total">RM0.00</p>
+            <button id="wacart" class="outline" hidden>Send bag to WhatsApp</button>
+          </div>
+          <form id="orderform" class="panel">
+            <label>Full name<input name="customer" required maxlength="100"></label>
+            <label>WhatsApp / phone<input name="phone" type="tel" required maxlength="25"></label>
+            <label>Requested date (MYT)<input name="date" type="date" required></label>
+            <label>Fulfilment<select name="method"><option>Pickup</option><option>Grab / Lalamove</option></select></label>
+            <label>Notes / allergies<textarea name="notes" maxlength="1000"></textarea></label>
+            <label class="check"><input type="checkbox" required> I agree to the ordering terms below.</label>
+            <button id="place" disabled>Submit pre-order</button>
+            <p class="small">
+              Price confirmed by the server. No payment until your order has been created. Rider fees are separate.
+            </p>
+          </form>
+        </div>
+        <div id="payment" class="panel" hidden></div>
+      </section>
+      <section id="tracking">
+        <span class="eyebrow">03 / FOLLOW YOUR ROLLS</span>
+        <h2>Track your order.</h2>
+        <form id="trackform" class="panel">
+          <label>Order ID<input name="id" required></label>
+          <label>Private tracking code<input name="token" required></label>
+          <button>Check status</button>
+        </form>
+        <div id="trackingresult" aria-live="polite"></div>
+      </section>
+      <section>
+        <h2>Good to know.</h2>
+        <p id="terms"></p>
+        <p class="small">
+          Privacy: your contact information is used to fulfil your order. Only authorized shop admins can access order details. Keep your tracking code private.
+        </p>
+      </section>
+    </main>
+    <footer>THE GULUNG GULUNG · 
+      <a href="https://www.instagram.com/thegulunggulung/">Instagram</a> · 
+      <a href="admin.html">Owner login</a>
+    </footer>
+    <noscript>JavaScript is needed to place orders and track status. Please open in a normal browser.</noscript>
+  </body>
+</html>

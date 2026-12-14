@@ -1,0 +1,3 @@
+project_id = "thegulunggulung"
+[functions.notify-order]
+verify_jwt = false

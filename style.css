@@ -11,3 +11,402 @@
 @media(max-width:360px){header nav{gap:7px}header nav a{font-size:12px}.logo{width:75px}.product h3{font-size:16px}.product p{font-size:12px}.brand-strip{font-size:8px}.hero-copy{padding:16px 9px}.admin header nav a{font-size:11px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media(max-width:760px){html{scroll-padding-bottom:calc(85px + env(safe-area-inset-bottom))}.storefront main :is(button,input,select,textarea,a){scroll-margin-block:90px}.storefront #tracking{scroll-margin-bottom:90px}}
+
+/* ========================================
+   THE GULUNG GULUNG
+   DEEP FOREST THEME V2
+   ======================================== */
+
+:root {
+    --forest: #0F1F17;
+    --emerald: #1E3A2E;
+    --moss: #3E5A3F;
+    --sage: #6B7F67;
+    --cream: #C7CBB8;
+    --charcoal: #3D4337;
+
+    /* Existing design tokens */
+    --ink: var(--forest);
+    --green: var(--cream);
+    --lime: var(--cream);
+    --paper: var(--cream);
+    --line: var(--sage);
+    --muted: var(--cream);
+    --white: var(--cream);
+
+    --shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+}
+
+
+/* GENERAL BACKGROUND */
+
+body,
+body.admin {
+    background: var(--forest);
+    color: var(--cream);
+    color-scheme: dark;
+}
+
+::selection {
+    background: var(--cream);
+    color: var(--forest);
+}
+
+
+/* HEADER & ANNOUNCEMENT */
+
+header {
+    background: var(--emerald);
+    color: var(--cream);
+    border-bottom: 1px solid var(--moss);
+}
+
+.ticker {
+    background: var(--cream);
+    color: var(--forest);
+}
+
+header nav .pill {
+    background: var(--cream);
+    color: var(--forest);
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    background: var(--emerald);
+    color: var(--cream);
+    border: 1px solid var(--moss);
+}
+
+.hero-art {
+    background: var(--charcoal);
+}
+
+.hero-copy > p:not(.small),
+.hero .small,
+.hero .eyebrow {
+    color: var(--cream);
+}
+
+.hero-stamp {
+    background: var(--cream);
+    color: var(--forest);
+    border-color: var(--forest);
+}
+
+.brand-strip {
+    background: var(--moss);
+    color: #FFFFFF;
+}
+
+
+/* TYPOGRAPHY */
+
+.eyebrow,
+.panel-kicker,
+.accent,
+.intro,
+.small {
+    color: var(--cream);
+}
+
+
+/* PRIMARY BUTTONS */
+
+button,
+.btn,
+.hero .btn,
+.product button,
+.admin header button {
+    background: var(--cream);
+    color: var(--forest);
+    border: 1px solid var(--cream);
+}
+
+button:hover:not(:disabled),
+.btn:hover,
+.hero .btn:hover,
+.product button:hover:not(:disabled) {
+    background: #DCE0CF;
+    color: var(--forest);
+    border-color: #DCE0CF;
+}
+
+
+/* SECONDARY BUTTONS */
+
+.outline,
+.hero .outline {
+    background: transparent;
+    color: var(--cream);
+    border: 1px solid var(--sage);
+}
+
+.outline:hover:not(:disabled),
+.hero .outline:hover {
+    background: var(--moss);
+    color: #FFFFFF;
+}
+
+
+/* PRODUCT CARDS */
+
+.product,
+.panel {
+    background: var(--emerald);
+    color: var(--cream);
+    border: 1px solid var(--moss);
+    box-shadow: var(--shadow);
+}
+
+.product img,
+.placeholder {
+    background: var(--charcoal);
+    color: var(--cream);
+}
+
+.product p {
+    color: var(--cream);
+}
+
+
+/* MENU CATEGORY FILTER */
+
+.menu-tabs button {
+    background: transparent;
+    border: 1px solid var(--sage);
+    color: var(--cream);
+}
+
+.menu-tabs button.active,
+.menu-tabs button:hover:not(:disabled) {
+    background: var(--cream);
+    color: var(--forest);
+    border-color: var(--cream);
+}
+
+
+/* CHECKOUT & INPUT FIELDS */
+
+input,
+select,
+textarea {
+    background: var(--forest);
+    color: var(--cream);
+    border: 1px solid var(--sage);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: var(--cream);
+    opacity: 0.7;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--cream);
+}
+
+.check input {
+    accent-color: var(--cream);
+}
+
+:focus-visible {
+    outline-color: var(--cream);
+}
+
+
+/* ADMIN DASHBOARD */
+
+.admin .metric {
+    background: var(--emerald);
+    color: var(--cream);
+    border: 1px solid var(--moss);
+}
+
+.metric small {
+    color: var(--cream);
+}
+
+.metric:nth-child(-n+3) {
+    background: var(--cream);
+    color: var(--forest);
+    border-color: var(--cream);
+}
+
+.metric:nth-child(-n+3) small {
+    color: var(--forest);
+}
+
+.owner-label {
+    color: var(--cream);
+    border-color: var(--sage);
+}
+
+
+/* ADMIN SIDEBAR */
+
+.tabs {
+    background: var(--emerald);
+    border: 1px solid var(--moss);
+}
+
+.tabs button {
+    background: transparent;
+    color: var(--cream);
+    border-color: transparent;
+}
+
+.tabs button.active,
+.tabs button:hover:not(:disabled) {
+    background: var(--cream);
+    color: var(--forest);
+}
+
+.tabs button.outline {
+    border-color: var(--sage);
+}
+
+
+/* ADMIN TABLES */
+
+.tablewrap {
+    background: var(--emerald);
+    border-color: var(--moss);
+}
+
+table {
+    color: var(--cream);
+}
+
+th {
+    background: var(--moss);
+    color: #FFFFFF;
+}
+
+td,
+th,
+.row {
+    border-bottom-color: var(--sage);
+}
+
+tbody tr:hover {
+    background: var(--charcoal);
+}
+
+
+/* STATUS LABELS */
+
+.tag {
+    background: var(--cream);
+    color: var(--forest);
+}
+
+
+/* SUCCESS & ERROR MESSAGES */
+
+.notice {
+    background: var(--moss);
+    color: #FFFFFF;
+    border-color: var(--sage);
+}
+
+.notice.error {
+    background: #482A26;
+    color: #FFE0DC;
+    border-color: #BB766A;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: var(--emerald);
+    color: var(--cream);
+    border-color: var(--moss);
+}
+
+
+/* MOBILE BOTTOM NAVIGATION */
+
+.mobile-dock {
+    background: var(--emerald);
+    color: var(--cream);
+    border-top: 1px solid var(--moss);
+}
+
+.mobile-dock a span {
+    color: var(--cream);
+}
+
+.mobile-dock .dock-bag {
+    background: var(--cream);
+    color: var(--forest);
+}
+
+.mobile-dock .dock-bag span {
+    color: var(--forest);
+}
+
+
+/* DESKTOP */
+
+@media (min-width: 1000px) {
+
+    .storefront .products {
+        grid-template-columns:
+            repeat(5, minmax(0, 1fr));
+    }
+
+    .mobile-dock {
+        display: none;
+    }
+}
+
+
+/* TABLET */
+
+@media (min-width: 761px) and (max-width: 999px) {
+
+    .storefront .products {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+
+    .mobile-dock {
+        display: none;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 760px) {
+
+    .storefront .products {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .hero,
+    .split,
+    .workspace-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .admin .metrics {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .storefront .mobile-dock {
+        display: flex;
+    }
+
+    .admin .mobile-dock {
+        display: none;
+    }
+}

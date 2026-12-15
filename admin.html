@@ -8,4 +8,47 @@
     <link rel="stylesheet" href="style.css">
     <script defer src="config.js"></script>
     <script defer src="app.js"></script>
-    <script defer src="ui.js"></script></head><body class="admin"><header><a href="index.html"><img class="logo" src="assets/logo-transparent.png" alt="The Gulung Gulung"></a><nav><a href="index.html">View storefront ↗</a><button id="logout" hidden>Sign out</button></nav></header><main><div class="admin-heading"><div><span class="eyebrow">PRIVATE / OWNER WORKSPACE</span><h1>Business HQ<span class="accent">.</span></h1><p class="intro">Your orders, menu and finances in one place.</p></div><span class="owner-label">OWNER PORTAL</span></div><div id="notice" role="status" class="notice" hidden></div><form id="login" class="panel narrow"><div class="panel-kicker">AUTHORIZED ACCESS</div><h2>Welcome back.</h2><label>Email<input type="email" name="email" autocomplete="username" required></label><label>Password<input type="password" name="password" autocomplete="current-password" required></label><button>Sign in securely</button></form><div id="workspace" hidden><div class="overview-heading"><h2>Overview</h2><span class="small">All recorded time</span></div><div id="metrics" class="metrics"></div><div class="workspace-grid"><nav class="tabs" aria-label="Admin modules"><div class="panel-kicker">WORKSPACE</div><button data-tab="orders">Orders</button><button data-tab="manual">WhatsApp orders</button><button data-tab="content">Website</button><button data-tab="menuadmin">Menu</button><button data-tab="costing">Costing</button><button data-tab="finance">P&L</button><button id="refresh" class="outline">Refresh</button></nav><div id="view" class="admin-view"></div></div></div></main></body></html>
+    <script defer src="ui.js"></script>
+    <script defer src="batch-costing.js"></script>
+  </head>
+  <body class="admin">
+    <header>
+      <a href="index.html">
+        <img class="logo" src="assets/logo-transparent.png" alt="The Gulung Gulung"></a>
+      <nav>
+        <a href="index.html">View storefront ↗</a>
+        <button id="logout" hidden>Sign out</button>
+      </nav>
+    </header>
+    <main>
+      <div class="admin-heading">
+        <div>
+          <span class="eyebrow">PRIVATE / OWNER WORKSPACE</span>
+          <h1>Business HQ<span class="accent">.</span></h1>
+          <p class="intro">Your orders, menu and finances in one place.</p>
+        </div>
+        <span class="owner-label">OWNER PORTAL</span>
+      </div>
+      <div id="notice" role="status" class="notice" hidden></div>
+      <form id="login" class="panel narrow">
+        <div class="panel-kicker">AUTHORIZED ACCESS</div>
+        <h2>Welcome back.</h2>
+        <label>Email<input type="email" name="email" autocomplete="username" required>
+        </label>
+        <label>Password<input type="password" name="password" autocomplete="current-password" required></label>
+        <button>Sign in securely</button>
+      </form>
+      <div id="workspace" hidden>
+        <div class="overview-heading">
+          <h2>Overview</h2>
+          <span class="small">All recorded time</span>
+        </div>
+        <div id="metrics" class="metrics"></div>
+        <div class="workspace-grid">
+          <nav class="tabs" aria-label="Admin modules">
+            <div class="panel-kicker">WORKSPACE</div>
+            <button data-tab="orders">Orders</button>
+            <button data-tab="manual">WhatsApp orders</button>
+            <button data-tab="content">Website</button>
+            <button data-tab="menuadmin">Menu</button><button data-tab="costing">Costing</button><button data-tab="finance">P&L</button><button id="refresh" class="outline">Refresh</button></nav><div id="view" class="admin-view"></div></div></div></main></body></html>
+
